@@ -1,0 +1,25 @@
+{
+  "name": "property-blockchain-contracts",
+  "version": "1.0.0",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:devnet": "hardhat run scripts/deploy.js --network devnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network mainnet",
+    "deploy:amoy": "npm run deploy:devnet",
+    "smoke:devnet": "hardhat run scripts/smoke-test-devnet.js --network devnet",
+    "smoke:mainnet": "hardhat run scripts/smoke-test-devnet.js --network mainnet",
+    "sync:frontend:devnet": "node scripts/sync-frontend.js devnet",
+    "sync:frontend:mainnet": "node scripts/sync-frontend.js mainnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "@openzeppelin/contracts-upgradeable": "^5.0.2",
+    "@openzeppelin/hardhat-upgrades": "^3.2.1",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.5"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "environment": "devnet",
+  "network": "Polygon Amoy (Devnet)",
+  "chainId": 80002,
+  "note": "Run npm run deploy:devnet in contracts/, then npm run sync:frontend:devnet"
+}
