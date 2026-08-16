@@ -6,13 +6,23 @@ Production-grade **parallel trust layer** for Indian real estate on **Polygon**.
 
 ## Documentation map
 
+**MVP pack** (start here):
+
 | Document | Description |
 |----------|-------------|
-| **[System Design](docs/SYSTEM_DESIGN.md)** | Full stack, architecture diagrams, end-to-end flows |
+| **[docs/README.md](docs/README.md)** | MVP scope, stack freeze, how to run, doc index |
+| [discussion.md](docs/discussion.md) | Locked product/tech decisions |
+| [flow.md](docs/flow.md) | End-to-end user and contract flows |
+| [flaw.md](docs/flaw.md) | Threats, legal warnings, known holes |
+| [futureimplementation.md](docs/futureimplementation.md) | Deferred after MVP |
+
+**Architecture & ops:**
+
+| Document | Description |
+|----------|-------------|
+| [System Design](docs/SYSTEM_DESIGN.md) | Full stack and diagrams |
 | [Contracts module](contracts/README.md) | Smart contracts, roles, on-chain flows |
 | [Backend module](backend/README.md) | REST API, PostgreSQL, IPFS, cron |
-| [Frontend module](frontend/README.md) | Next.js pages, MetaMask, UI flows |
-| [Docs index](docs/README.md) | All documentation links |
 | [Environments](docs/ENVIRONMENTS.md) | Devnet vs mainnet |
 | [Deployment](docs/DEPLOYMENT.md) | Deploy steps |
 
